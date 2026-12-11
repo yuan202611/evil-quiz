@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#1e1513"><meta name="color-scheme" content="dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'"><title>测测你有多恶毒？｜不正经研究所</title>
+<style>
+:root{--bg:#1e1513;--surface:#2b1c18;--raise:#38251f;--text:#fff1dd;--muted:#dfc0af;--line:#64453b;--acid:#ffc457;--lav:#ffb1a1;--dim:#c5a199;--mono:ui-monospace,'Cascadia Mono',monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}button,a{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--lav);outline-offset:4px}button:disabled{cursor:default;opacity:.46}button,a,summary{-webkit-tap-highlight-color:transparent}main,.bar,.foot{max-width:740px;margin:auto;padding-inline:clamp(17px,5vw,38px)}main{min-height:min(650px,75vh);padding-bottom:25px}#content:focus{outline:none}.bar{height:67px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14px;letter-spacing:.04em}.brand b{width:28px;height:28px;display:grid;place-items:center;background:var(--acid);color:#271609;transform:rotate(-7deg)}.mono,small,.kicker{font-family:var(--mono);letter-spacing:.09em;font-size:11px}.bar small,.foot{color:var(--dim)}.foot{font-size:11px;display:flex;gap:10px;justify-content:space-between;padding-block:12px max(20px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}.kicker{color:var(--acid);font-weight:750}.hero{position:relative;isolation:isolate;border:1px solid #ad5e43;overflow:hidden;background:#502e23;min-height:470px}.heroInner{position:relative;z-index:1;padding:24px clamp(21px,5vw,40px) 30px;display:flex;flex-direction:column;min-height:470px;justify-content:space-between}.hero h1{margin:18px 0 0;font-size:clamp(36px,8.4vw,64px);line-height:1.12;letter-spacing:-.07em;font-weight:950}.hero h1 em{font-style:normal;color:var(--acid)}.hero p{font-size:14px;max-width:26ch;color:#fff0db;margin:0}.hero svg{position:absolute;bottom:10px;right:-10px;width:min(100%,435px);height:78%;opacity:.94}.issue{align-self:flex-start;display:inline-flex;gap:10px;color:var(--acid);border:1px solid #976b50;padding:4px 9px;background:#35221b}.bigGhost{position:absolute;bottom:16px;left:-5px;font-size:140px;font-weight:950;line-height:.8;letter-spacing:-.09em;color:#7f3d2e;opacity:.75;z-index:-1}.cta,.secondary,.quiet{min-height:48px;border-radius:3px;padding:10px 15px;font-weight:800}.cta{background:var(--acid);color:#251706;border:1px solid var(--acid)}.secondary{background:var(--surface);border:1px solid #9d6650}.quiet{background:none;border:1px solid var(--line);color:var(--muted)}.homeActions{display:grid;gap:9px;margin-top:12px}.homeActions button:first-child{display:flex;justify-content:space-between;align-items:center;min-height:57px}.subline{font-size:12px;color:var(--muted);margin:12px 0 0}.meter{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:11px 0 25px}.meter i{height:4px;background:#67493b}.meter .done{background:#c9906d}.meter .here{background:var(--acid)}.row,.actions{display:flex;gap:9px;align-items:center;justify-content:space-between}.actions{flex-wrap:wrap;margin-top:15px}.actions .cta{flex:1}.q-head{display:flex;gap:10px;align-items:end}.q-head strong{font-size:42px;line-height:1;font-family:var(--mono);letter-spacing:-.1em}.q-head span{color:var(--muted)}h1,h2,h3,p{overflow-wrap:anywhere}.q h1,.review h1{font-size:clamp(27px,6vw,38px);line-height:1.22;margin:9px 0;letter-spacing:-.04em}.prompt{margin:8px 0 18px;color:var(--muted);font-size:15px}.answers{display:grid;gap:8px}.option{width:100%;min-height:55px;display:grid;grid-template-columns:27px 1fr;align-items:center;gap:10px;text-align:left;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:3px;font-size:15px}.option b{display:grid;place-items:center;width:24px;height:24px;color:var(--lav);background:#42271f;font:13px var(--mono);border-radius:2px}.option[aria-checked=true]{background:#553522;border-color:var(--acid);color:#fff1cd}.option[aria-checked=true] b{background:var(--acid);color:#2b1b0d}.q .actions{position:static;padding:1px 0 max(8px,env(safe-area-inset-bottom))}.reviewline[data-dirty=true]{border-left:2px solid var(--acid);background:var(--surface)}.draft-badge{color:var(--acid);font-weight:700}.share-fallback{font-size:13px;color:var(--muted);border-left:2px solid var(--lav);padding-left:9px}.muted{color:var(--muted)}.dossier{position:relative;overflow:hidden;background:var(--lav);color:#38211b;padding:23px 20px 22px;border:1px solid #ffd5b8}.dossier .kicker{color:#53291f}.dossier h1{position:relative;z-index:1;font-size:clamp(35px,8.5vw,61px);line-height:1.06;letter-spacing:-.08em;margin:22px 0 12px;max-width:95%}.dossier .sigil{position:absolute;right:5px;top:9px;font-size:140px;line-height:1;color:#da6f59;z-index:0}.dossier blockquote{position:relative;z-index:1;margin:0;font-weight:800;max-width:33ch}.dossier p{position:relative;z-index:1;margin:12px 0 0;font-size:14px;max-width:50ch}.rsection{border-bottom:1px solid var(--line);padding:16px 0}.rsection h2{font-size:19px;margin:0 0 7px}.rsection p{font-size:14px;margin:5px 0}.traits{display:grid;gap:10px;margin-top:12px}.traits div{border-left:2px solid var(--lav);padding-left:10px;font-size:14px}.traits b{display:block;color:var(--lav);font-size:12px}.chart{display:grid;grid-template-columns:minmax(140px,1fr) minmax(112px,1fr);gap:10px;align-items:center}.chart svg{width:min(100%,245px);display:block;margin:auto}.scores{margin:0;padding:0;list-style:none;font:15px/2.05 var(--mono)}.scores li{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:6px}.scores strong{color:var(--acid);white-space:nowrap}.insight{border-left:3px solid var(--acid);padding:9px 12px;background:#38241d;font-size:14px;margin-top:12px}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.chip{padding:3px 8px;background:#40281e;border:1px solid #876252;border-radius:99px;font-size:12px}.change{padding:8px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:800;padding:12px 0;color:var(--lav)}.reviewline{width:100%;text-align:left;display:block;padding:11px 10px;border:none;border-bottom:1px solid var(--line);background:transparent}.reviewline span{display:block;font-size:13px;color:var(--muted)}.reviewline:hover{background:var(--surface)}.status{display:none;color:#ffe1b5;padding:7px 9px;border:1px solid #9f6449;font-size:13px;margin-bottom:12px}.status.on{display:block}.shareImg{display:block;width:100%;max-width:375px;margin:12px auto}.shareBox{background:var(--surface);padding:14px;border:1px solid var(--line);margin-top:12px}.anchor{display:inline-flex;align-items:center;text-decoration:none}.confirm{padding:12px;background:var(--surface);border:1px solid var(--line);margin:10px 0}.confirm p{margin:0}.topback{min-height:36px;padding:4px 8px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(min-width:560px){.traits{grid-template-columns:1fr 1fr}.heroInner{min-height:500px}.hero .bigGhost{font-size:184px}}@media(max-width:360px){.hero,.heroInner{min-height:420px}.bar{height:59px}.q .meter{margin-bottom:19px}.hero svg{right:-25px}}@media print{.bar,.foot,.actions,.shareBox{display:none}body{background:#fff;color:#1e1513}}
+.match-gauge{display:flex;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1;margin-top:16px}.match-gauge strong{font:900 20px/1.2 var(--mono);letter-spacing:-.045em}.match-gauge .match-pill{display:inline-flex;align-items:center;gap:6px;background:#49271e;color:#fff1dd;border-radius:3px;padding:5px 8px;font-size:12px}.match-gauge small{font-size:12px;line-height:1.4;letter-spacing:0;color:#48251f}
+.access-card{position:relative;overflow:hidden;border:1px solid #ad5e43;background:#502e23;padding:clamp(20px,6vw,38px);margin-top:12px;isolation:isolate}.access-card:before{content:"002";font:950 clamp(108px,33vw,230px)/.85 var(--mono);letter-spacing:-.16em;position:absolute;z-index:-1;bottom:0;right:12px;color:#763d2a;pointer-events:none}.access-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:22px}.access-icon{width:54px;height:54px;display:grid;place-items:center;color:var(--lav);background:#35221b;border:1px solid #976b50}.access-card h1{font-size:clamp(32px,8.4vw,58px);letter-spacing:-.07em;line-height:1.1;margin:8px 0;color:var(--text)}.access-card h1 span{color:var(--acid)}.access-copy{font-size:15px;color:var(--muted);margin:12px 0 20px}.access-card .access-interaction{max-width:380px}.access-card label{display:block;font-size:14px;font-weight:800;margin-bottom:6px}.access-card input{background:#332219;border:1px solid #9d6950;border-radius:3px;color:var(--text);width:100%;height:52px;padding:9px 12px;font:inherit;font-size:16px}.access-card input::placeholder{color:#e6bfa7}.access-card input:focus{outline:2px solid var(--lav);outline-offset:2px}.access-card input[aria-invalid=true]{border-color:#ffb9ba}.access-error{font-size:13px;color:#ffd0cf;margin:5px 0 8px;min-height:21px}.access-card .cta{width:100%;display:flex;align-items:center;justify-content:space-between}
+.access-field{position:relative}.access-field input{padding-inline-end:79px}.access-toggle{position:absolute;inset-inline-end:5px;top:5px;min-width:64px;height:42px;border:0;border-inline-start:1px solid #87583f;background:#332219;color:var(--lav);font-size:14px}.access-hint{color:#f7ca9b;font-size:13px;margin:11px 0 0}.access-hint[hidden]{display:none}
+.prophecy{margin:28px 0 10px;border-top:1px solid var(--line);padding-top:16px}.prophecy h2{margin:5px 0 9px;font-size:22px}.prophecy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 11px;margin:0;padding:0;list-style:none}.prophecy-grid li{min-width:0;display:flex;align-items:flex-start;gap:7px;padding:9px 0;border-top:1px solid var(--line)}.prophecy-grid .lead-glyph{flex:none;color:var(--acid);font-size:18px;line-height:1.35}.prophecy-grid strong{display:block;color:var(--text);font-size:13px;line-height:1.4}.prophecy-grid div span{display:block;color:var(--muted);font-size:12px}.dossier .subtype{margin-top:8px;font-size:13px;color:#53291f}.subtype b{display:inline-block;border:1px solid #b5533e;border-radius:2px;padding:0 4px;margin-right:4px}.field-notes{display:grid;gap:8px;margin:8px 0 12px}.field-notes>div{padding:8px 10px;background:var(--surface);border-left:2px solid var(--acid)}.field-notes b{color:var(--acid);font-size:13px}.field-notes p{color:var(--text);margin:3px 0 0}.notes h3{font-size:16px;color:var(--lav);margin:18px 0 4px}.score-details{border-bottom:1px solid var(--line);margin:8px 0 0}.score-details>summary{color:var(--muted)}
+@media(min-width:560px){.field-notes{grid-template-columns:1fr 1fr}.prophecy-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.chart:has(.radar-eight){gap:10px;grid-template-columns:minmax(144px,.85fr) minmax(0,1.15fr)}.chart .radar-eight{max-width:240px}.chart:has(.radar-eight) .scores li{font:13px/2.1 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}.chart:has(.radar-eight) .scores small{font-size:10px}
+@media(max-width:520px){.chart:has(.radar-eight){grid-template-columns:1fr}.chart:has(.radar-eight) .scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}}
+
+.heatBox{margin-top:14px;border:1px solid #996750;padding:13px 15px;background:#302019}.heatHeading{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:14px;color:var(--acid)}.heatHeading span{font:700 14px/1.6 var(--mono)}.heatBox p{font-size:12px;color:var(--muted);margin:6px 0 0}.heatTrack{height:6px;margin-top:8px;background:#694434;overflow:hidden}.heatTrack i{display:block;height:100%;background:linear-gradient(90deg,#ffcf66,#f36b54)}
+.hero,.access-card{border-radius:13px 13px 13px 2px}.cta,.secondary,.quiet,.option{border-radius:7px}.hero svg{bottom:13px;right:-11px;width:min(100%,430px);height:76%}.hero h1{font-weight:900;letter-spacing:-.05em}.hero p{max-width:31ch;padding-block:5px;background:#502e23d9;border-radius:4px;width:max-content;max-width:100%;padding-inline:4px}.heatBox,.dossier{border-radius:9px}.profileTags{position:relative;z-index:1;display:flex;gap:5px;flex-wrap:wrap;margin:2px 0 9px}.profileTags span{font-size:11px;font-weight:800;border:1px solid #a45342;border-radius:20px;padding:1px 7px;color:#4c261d}.radarBlock h2{margin-bottom:10px}.dossier .sigil{font-size:126px}
+@media(max-width:360px){.hero svg{right:-18px;bottom:18px}}
+
+.dossier .matchRead{margin-block:6px 0;color:#52291f;font-size:12px}
+.reportBody{display:grid;gap:12px;margin:12px 0 21px}.reportPair{display:grid;gap:10px}.reportPair>div,.reportAlly{background:#2e201b;padding:11px 13px;border-left:2px solid #a36b47}.reportPair b,.reportAlly b,.reportSay b{font-size:13px;color:var(--acid)}.reportPair p,.reportAlly p,.reportSay p{font-size:14px;margin:5px 0 0;line-height:1.68}.reportPair .counter{display:block;margin:0}.reportPair .counter>div{padding:0;background:transparent;border:0}.reportSay{padding:12px 13px;background:#543324;border:1px solid #98624b;border-radius:6px}.profileIntro{border-top:1px solid var(--line);padding-top:8px}.profileIntro h3{margin:0 0 4px}
+@media(min-width:560px){.reportPair{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><header class="bar"><div class="brand"><b aria-hidden="true">不</b>不正经研究所</div><small>PEPPER LAB / 002</small></header><main><div id="notice" class="status" role="status"></div><div id="content" tabindex="-1"><section class="access-card" id="access-card" aria-labelledby="access-title">
+<div class="access-head"><span class="issue mono">试饮 002 / 访问受限</span><span class="access-icon" aria-hidden="true"><svg viewBox="0 0 44 44" width="36" height="36" fill="none"><path d="M12 19v-6a10 10 0 0 1 20 0v6M6 19h32v21H6z" stroke="currentColor" stroke-width="2"/><circle cx="22" cy="28" r="2.5" fill="currentColor"/><path d="M22 30v4" stroke="currentColor" stroke-width="2"/></svg></span></div>
+<div class="kicker">解密入口</div>
+<h1 id="access-title">这瓶还没开封<span>。</span></h1>
+<p class="access-copy" id="access-copy">请输入密码，进入辣度实验。密码在发货信息里。</p>
+<div class="access-interaction">
+<label for="access-code">密码</label>
+<div class="access-field"><input id="access-code" type="password" inputmode="numeric" enterkeyhint="go" autocomplete="off" placeholder="请输入密码" aria-describedby="access-copy access-error"><button class="access-toggle" id="access-toggle" type="button" aria-label="显示密码" disabled>显示</button></div>
+<p class="access-error" id="access-error" aria-live="polite"></p>
+<button class="cta" id="access-unlock" type="button" disabled><span>开启试饮</span><span aria-hidden="true">→</span></button>
+<p class="access-hint" id="access-hint">如果按钮一直不可用，可能是当前预览限制了网页运行。请用浏览器打开再试。</p>
+</div>
+</section></div><div id="live" class="sr" aria-live="polite"></div></main><footer class="foot"><span>辣度实验 · 002</span><span>虚构娱乐，不是心理测评</span></footer>
+<script>
+function runArchive(){
+const types=[{"n":"拒绝不客气","d":"划线","code":"01","glyph":"⊣","quote":"我说能帮十分钟，不是叫你填满我的周末。","desc":"你最会分清「可以帮一把」和「以后都归我管」。朋友临时加活，你不一定发火，但会当场问清：哪一段是我答应的？剩下的谁负责？","gift":"别人习惯把一句「没问题」听成长期承诺。你会把时间、范围和截止说死，让人知道这次帮忙不能每周续。","trap":"你一上来就说不行，可能把本来愿意商量的人也挡回去了。稍微多说明半句原因，不等于你在征求批准。"},{"n":"阴阳大师","d":"吐槽","code":"02","glyph":"✳","quote":"这事做得真周到，除了没问我。","desc":"你听到一句明显不合理的话，脑子里先蹦出来的往往是一句吐槽。尴尬的时候这很管用：大家一笑，原本没人敢说的那个问题就摆上桌了。","gift":"你会抓住对方话里不对劲的那两个字，原样还回去。比如借你东西不还还夸你大方，你是最可能回「大方是形容词，不是续借许可」的人。","trap":"有时你点完题就算了，对方却只听见了讽刺。真想把东西拿回来，最后那句「周五还我」不能省。"},{"n":"记仇本本","d":"查验","code":"03","glyph":"⌕","quote":"我不吵，你先把那句原话找出来。","desc":"你未必真记仇，但你很难忽略别人把话说变了。遇到费用、时间或分工对不上，你会先翻聊天记录，只找能把事情说清的那一条，不急着争谁的态度差。","gift":"一句「我以为你同意」通常糊弄不过你。你会问是哪天、哪一步、谁确认的。有了具体信息之后，你反而是比较容易翻篇的人。","trap":"对方已经承认记错，你还把整段记录贴一遍，事情就容易从核对变成让人难堪。把事实讲清就够了。"},{"n":"已读撤退","d":"撤场","code":"04","glyph":"↗","quote":"你们要继续说的话，我先去吃饭。","desc":"你往往最早发现谈话已经不解决问题：同一句话来回三次，谁也没打算改主意。你不再接每一个问题，先关通知、把自己的事做完，等能谈具体安排再回来。","gift":"你不靠放狠话赢场面；你厉害在于不把整晚赔给一场重复争论。你愿意暂停，但也可以说明什么时候重新谈。","trap":"什么都不说就消失，别人可能以为你惩罚他。关系还想留着，就交代一句你为什么先走、要不要再约时间。"},{"n":"笑面藏刀","d":"回旋","code":"05","glyph":"↝","quote":"没事，我能理解。照做就算了。","desc":"你面子给得很足，实质上没打算退。别人提出不太合理的请求，你会先接住他的难处，再把话题转到能谈的方案。对方发现你拒绝时，场面往往还不难看。","gift":"你会用一句玩笑把原本硬碰硬的对话转轻，但拒绝依然有效。你可以一起找别人帮忙，不代表你就是那个人。","trap":"有些人只听得出你的笑，听不出你已经拒绝。涉及时间或钱时，要有一句明确的「这次我不接」。"},{"n":"反手改剧本","d":"反写","code":"06","glyph":"✎","quote":"这题不给第三个选项？那我自己写一个。","desc":"别人给你两个选项，而两个都让你吃亏时，你不急着逐个反驳。你更愿意把目标问清楚，然后提出一条新的做法，让大家不必照旧安排硬选。","gift":"你的厉害之处是把「要么你全做，要么算了」拆开：哪些必须现在完成，哪些能分给别人，哪些根本不必做。你用一份更可行的安排拒绝原方案。","trap":"对方有时只想听能不能，你却给了整套新规则。先给短答，再说你愿意尝试什么。"},{"n":"冷脸救场","d":"复位","code":"07","glyph":"⊕","quote":"东西还在坏，等修完你们再分锅。","desc":"你更关心手头到底卡在哪一步。出错时，你可能已经找到了备用办法，旁边的人还在聊谁先提的要求。你愿意帮一把，但不见得愿意替谁解释整个过程。","gift":"你的反击通常是一句很实在的问话：「现在谁能接这个？」你把能处理的部分先做掉，也让只会解释的人必须回答具体问题。","trap":"太顺手就会变成第二负责人。救急之前先报个边界：我暂时处理什么，剩余部分由谁接回去。"},{"n":"软话硬挡","d":"接住","code":"08","glyph":"◇","quote":"我知道你着急，但这件事还是不行。","desc":"你一般愿意先听清楚别人为什么那么说。你会给对方一个重新开口的机会，不想靠刺人的话让人闭嘴。但看懂他在为难，并不等于要照他的意思做。","gift":"你既能听明白那句请求背后的急，也能把不答应的理由讲出来。对话因此不必变成谁赢谁输，事情也不会被你稀里糊涂接走。","trap":"一直换位思考容易忘了自己也有事。已经说过不行，对方再说一遍，不需要你再换一个理由解释。"}];
+const dossierNotes=[{"tease":"不替人兜底","trigger":"有人先在群里替你答应，最后才问你到底行不行。","ally":"软话硬挡","why":"你够直接，对方能帮你把事情说清而不把人说死。两个人记得先对齐，什么是可以谈的。","counter":"先斩后奏型朋友","counterNote":"他们最常说「我都跟别人说好了」。别接着替他想办法，先把自己没答应过这件事讲清楚。","tryLabel":"可以这样回","tryLine":"今晚我能帮你确认前两项，后面的我没答应。你现在找人还来得及。"},{"tease":"吐槽点题","trigger":"搞错的人开始为自己的失误讲一套大道理，旁边还真有人点头。","ally":"冷脸救场","why":"你负责把没人说出来的问题点破，对方把后续动作和负责人定下来。","counter":"听不出反话的人","counterNote":"你说「您真忙」，人家回「对啊」，然后继续拖。要解决事，就说你要什么、什么时候要。","tryLabel":"可以这样回","tryLine":"我刚才那句是开玩笑。说正事：今晚八点前，你能不能把答应我的东西发来？"},{"tease":"先核对原话","trigger":"有人拿半句聊天当证据，偏偏漏掉旁边那句「我还没确认」。","ally":"软话硬挡","why":"你把事实核对清楚，对方能帮忙把语气放平。更正信息不用让谁当众难堪。","counter":"每问一句就换一个版本的人","counterNote":"你不需要把四个版本都驳倒。把现在要定的那一项挑出来，只让对方确认它。","tryLabel":"可以这样回","tryLine":"周二群里说先待定，我那时没确认。现在只需要确定一个时间，你今天能给准吗？"},{"tease":"不上头就撤","trigger":"别人说「最后一句」说了五次，话题还是半小时前那件事。","ally":"拒绝不客气","why":"你知道什么时候该停，对方能说清楚下次回来要讨论什么。","counter":"不肯结束讨论的人","counterNote":"你说改天，人家一早就发「接着昨天」。把时间和要讨论的事一起说清，别只留一个「行吧」。","tryLabel":"可以这样回","tryLine":"今天先说到这里。我明晚九点有十分钟；到时候只确认下次到底谁负责订。"},{"tease":"场面好看，条件照旧","trigger":"对方明知道你不方便，还是在一群人面前笑着问你「肯定没问题吧」。","ally":"阴阳大师","why":"你先把尴尬接住，对方可以直说那句大家都听懂却不想讲的话。","counter":"只听前半句的人","counterNote":"你刚说「理解」，人家已经回「那就交给你」。先说不行，再给选项，顺序换一下就好。","tryLabel":"可以这样回","tryLine":"我知道你现在挺急。这事我不接，但我可以告诉你找谁问比较快。"},{"tease":"擅长出第三选项","trigger":"别人把已有决定包装成「你选吧」，连后悔和退出的空间都没留。","ally":"记仇本本","why":"你想出一个新方案，对方会把时间、资源和分工挨个核对。","counter":"只认原方案的人","counterNote":"不必逼对方当场接受整套新玩法。提出一次能验证的小改法，前提是你不会因此白接原来的活。","tryLabel":"可以这样回","tryLine":"全包不行。要保住周五，就先完成最关键的一项，其余各自认领。你看这样能不能试一次？"},{"tease":"先解决，再交回去","trigger":"大家一直说不是自己的锅，但眼看问题要影响原本没参与的人。","ally":"已读撤退","why":"你先把问题处理到能交接的程度，对方知道什么时候不该再加活。","counter":"说完谢谢就走的人","counterNote":"他们会把你的救场当作以后都归你的证明。事一稳，立刻说清楚谁接手下一步。","tryLabel":"可以这样回","tryLine":"我先顶这十分钟。接下来谁接？请现在定个人，我处理完就交回去。"},{"tease":"好说话，不包办","trigger":"有人拿「你最懂我」当理由，让你接受他原本该自己解决的事。","ally":"拒绝不客气","why":"你能把话听完，对方只负责在必要的时候提醒：理解归理解，我们没答应。","counter":"把理解当同意的人","counterNote":"越解释他越觉得还能商量。重复那句边界一次就好，不必证明你是个好人。","tryLabel":"可以这样回","tryLine":"我明白你为什么想让我来，但我这次没法替你做。你愿意的话，我们可以一起想别的办法。"}];
+const qs=[
+["三勺布丁只剩一勺","冰箱里那盒贴着你名字的布丁，只剩一勺。室友还很贴心地留了勺子。你的第一反应？",[["我这边不接受「试吃三分之二」。下次先问；想共享我们开一盒新的。",0,5,2],["补个新标签：摇一摇，有机会开出布丁。然后请他把原盒补上。",1,6,3],["先问是不是误把两盒拿反了；核对以后，再决定怎么补。",2,7,0],["我先拿勺出门买别的，顺嘴说一句：这勺先留作片尾彩蛋。",3,4,1]]],
+["群聊里多了一口锅","朋友在群里说「场地是你订的吧？怎么没位」，可你根本没负责订。现在大家全到了。",[["回一句「我荣获空气订位员」，再发一个附近还有位的地方。",1,6,3],["把最初的分工贴一下，只说可能记岔了；请订位的人一起确认。",2,7,1],["说明我没接过这项，这次也不代认；先退出群聊的连环追问。",3,0,2],["我接一下场：先别开追责大会。附近两家投票，吃上饭再说。",4,5,0]]],
+["猫当了摄影师","合照中心是一只正对镜头的猫，你只剩袖口。群里有人说这张就当大家头像。",[["翻前两张看有没有谁也被挡，然后问大家能不能换一张更齐的。",2,7,0],["这张我先不放头像，等找到人都在的再来喊我。",3,0,1],["挺好，猫的个人写真已验收。人类合照另找一张吧。",4,1,3],["两版吧：猫当封面，人当内页；我把两张合在一起。",5,6,2]]],
+["游戏里被封官","朋友没问就把你任命为周末联机的队长，说「你反正最闲」。你今晚其实只打算玩半小时。",[["我只玩半小时，队长另找。到点我就下线。",3,0,2],["这个《最闲玩家》头衔我先退货。我今晚只打一局，轻松点。",4,1,3],["看下谁确实有空，把队长改成一局轮一次；先发条时间确认。",5,2,1],["我帮这一局开房，之后就交回去；可能大家只是怕第一局没人开。",6,7,0]]],
+["生日祝福被预制","好友群要统一发一段肉麻祝福，有人帮你用你的口吻写好，还催你复制。",[["我走简装路线：不配全套特效，就发一句我自己的。",4,1,2],["查下之前说的是「一起祝」还是「必须同句」，改成每人留一行。",5,2,1],["先单独发完自己的祝福，群模板讨论我就不继续跟了。",6,3,0],["谢谢你替我想，但这条我想亲自写。我会参加，不用帮我发。",7,0,3]]],
+["抽奖箱突然会说话","桌游里，主持人宣布抽中「请客卡」的人必须买单。纸片背后其实写的是「自愿」。",[["把背面的字亮出来。改成愿意的人请一轮，不愿意的选一首歌。",5,2,2],["先把这轮停掉，按原价各付各的。下一轮我先当观众。",6,3,1],["猜你是想炒气氛。要不把大奖改成寿星点歌，大家都省点心？",7,4,0],["请客卡不是代扣协议。这笔我不认，快乐可以续杯。",0,1,3]]],
+["你成了默认分菜员","朋友聚餐，三次都有人把菜单直接塞给你，让你猜所有人忌口。第四次你怎么接？",[["我先发个忌口接龙，名额到齐后找一个愿意点单的人；我这次不猜了。",6,3,1],["懂你们怕点错。要不各报一个想吃的？不用谁当读心师。",7,4,0],["我不再做默认点单员；今天每个人选一道，最后一起确认。",0,5,2],["我的读心术本月已到期。把上次大家主动报过的忌口发出来。",1,2,3]]],
+["同款表情包误会","你的朋友把你的「嗯」当成生气，在聊天框写了两屏道歉。你其实只是在等公交。",[["你没惹我。我在等公交，手指冻得只剩一个字的续航。",7,4,0],["我没生气。下次不确定就直接问，别替我先写一整集。",0,5,2],["宣布《嗯》特别篇完结：是我手冷。补发原版三句。",1,6,3],["把前后对话看一眼，澄清我当时在路上，再先把手机收起来。",2,3,1]]],
+["约饭时间跳来跳去","群里半小时内发了三个集合时间。你已在门口，大家还在争谁临时改的。",[["把几次时间整理一下，说不是要抓谁，我们统一看最后一次确认。",2,7,0],["我等到七点一刻；之后我先吃。新方案发一句清楚的就行。",0,5,2],["我改演「路过食客」，先找位坐下。你们定了再叫我。",3,4,1],["今天唯一准时出席的是变更通知。发定位先入座，别再饿着聊了。",1,6,3]]],
+["手作课上的万能帮手","同桌把自己的材料推过来，说你做得快，顺手把两份都做了吧。老师马上巡视。",[["我的这份已经开工，你那份我不接。我先换到自己的工具旁。",3,0,2],["咱们这是双人份，不是双手授权。我可以先示范一个角。",1,6,3],["不如改成互教：我演示这个角，你示范另一个，谁的作品谁完成。",4,5,1],["你卡在哪一步？我先把步骤给你看一眼，但我不替你做。",2,7,0]]],
+["电影还没开演","朋友又要讲结局，说「这不算剧透，只是开头半小时」。你想保留惊喜。",[["我给剧透开发了静音模式。要聊剧情，片尾见。",4,1,3],["我们好像对「算不算」的标准不同。请先只说值不值得看。",2,7,0],["改个玩法：你给一个完全不涉及剧情的关键词，我到散场再猜你意思。",5,6,1],["我想自己看。你要讲我先摘个耳朵，散场再回来聊天。",3,0,2]]],
+["照片被加了滑稽滤镜","群里晒照片，有人给你的脸加了超夸张大眼滤镜。大家都笑了，你不太喜欢。",[["对一下原图：这张没问过我。换成大家都同意的普通合照吧。",5,2,2],["这张请撤掉，我先去忙别的。下次拍我可以，发前先问。",3,0,1],["知道是想逗大家，先撤掉我这张；想留纪念的话我补一张原图。",6,7,0],["这个滤镜的眼睛比我本人先到场。请让它下线，换原图吧。",4,1,3]]],
+["前台只剩一把伞","朋友说你一定愿意把伞让给大家，所以约了另一个人拿。你正准备出门。",[["先把自己的路线确认好：我需要用这把。可以一起问前台有没有备用。",6,3,1],["我这把伞没有加入公共交通系统。我们问前台借一把吧。",4,1,3],["我理解你想帮忙，但别先替我答应。我们一起找别的办法。",7,0,0],["确认下前台还有没有备用：能借就借，不能就按谁先用完谁交接。",5,2,2]]],
+["被送了一只超大纸箱","朋友来做客，把快递纸箱顺手留给你：「你家楼下垃圾桶好近」。你不想接手。",[["你可能腾不出手，我帮你提到门口；但请你下楼时带走。",7,4,0],["楼下有箱子回收点。咱俩一起下去，它不在我这里落户。",5,2,1],["我家不收纸箱寄宿生。你的箱子，请一起带走。",0,1,3],["现在就把纸箱放门边。你出去记得带，我就不另跑一趟了。",6,3,2]]],
+["排队突然变合集","市集上，前面那位说「朋友马上到」，说着来了五个人。他们想排到你前面。",[["请朋友都去后面排。要一起等，你可以过去找他们。",0,5,2],["我先问摊主怎么排；如果这边确实乱了，我换个摊位，不围着吵。",6,3,1],["这是排队，不是套餐升级。问摊主是不是按到场顺序。",1,2,3],["你是想和朋友站一起吧，可以去后面一起；大家等了不少时间。",7,4,0]]],
+["假想的终场字幕","不过是一场朋友局，有人却要你在结束前公开评价「今天谁最难相处」。你怎么处理？",[["字幕只写「全员有戏」，不写年度倒霉蛋。说说下次怎么安排更舒服吧。",1,6,3],["可能只是想复盘吧。我们每人说一件好玩的，别评人。",7,4,0],["先问这事是玩笑还是有人真有意见：有具体问题就另找时间聊，不公布名字。",2,3,1],["我不参加公开评人。改成每人提一条下次希望调整的事，我可以说。",0,5,2]]]
+];
+const CAP=24, SUM=3*qs.length;
+const pct=(n)=>Math.round(n/CAP*100);
+function heat(a){
+ const points=qs.reduce((sum,q,i)=>sum+(q[2][a[i]]?.[3]??0),0);
+ const level=points<=12?0:points<=24?1:points<=36?2:3;
+ return {points,level,name:["清口型","微辣型","带劲型","满格型"][level],percent:Math.round(points/48*100)};
+}
+function heatView(h){
+ return '<section class="heatBox" aria-label="剧本辣度"><div class="heatHeading"><strong>剧本辣度 · '+h.name+'</strong><span>'+h.points+' / 48</span></div><div class="heatTrack" aria-hidden="true"><i style="width:'+h.percent+'%"></i></div><p>看的是台词有多直、多有戏，不评价你善不善良。</p></section>';
+}
+
+function vector(c){const a=Array(types.length).fill(0);if(c){a[c[1]]=2;a[c[2]]=1}return a}
+function compute(a){const score=Array(types.length).fill(0);qs.forEach((q,i)=>vector(q[2][a[i]]).forEach((v,j)=>score[j]+=v));const order=types.map((_,i)=>i).sort((x,y)=>score[y]-score[x]||x-y);return {score,order,top:order.filter(i=>score[i]===score[order[0]]),total:score.reduce((x,y)=>x+y,0)}}
+function compare(a,b){const old=compute(a),now=compute(b),rows=[];qs.forEach((q,i)=>{if(a[i]!==b[i])rows.push({i,old:q[2][a[i]],now:q[2][b[i]]})});return {rows,delta:now.score.map((v,i)=>v-old.score[i]),old,now}}
+
+
+const $=id=>document.getElementById(id), root=$("content"), K="absurd-lab-venom-01", step=qs.length, L="ABCD";
+const token=()=>Date.now().toString(36)+"-"+Math.random().toString(36).slice(2);
+const empty=()=>({a:Array(step).fill(null),view:"home",q:0,baseline:null,previous:null,editing:false,draft:null,editId:null,run:token()});
+const good=(v,complete=false)=>Array.isArray(v)&&v.length===step&&v.every(x=>Number.isInteger(x)&&x>=0&&x<4||!complete&&x===null);
+let s=empty(), storage=true;
+function warn(t){$("notice").textContent=t;$("notice").classList.toggle("on",!!t)}
+try{
+ const raw=localStorage.getItem(K); if(raw){const x=JSON.parse(raw);
+ if(x&&good(x.a)){const active=x.editing===true&&good(x.a,true)&&good(x.draft,true)&&typeof x.editId==="string";
+ s={...empty(),a:x.a,view:["home","q","result","review"].includes(x.view)?x.view:"home",q:Number.isInteger(x.q)?Math.max(0,Math.min(step-1,x.q)):0,baseline:good(x.baseline,true)?x.baseline:null,previous:good(x.previous,true)?x.previous:null,editing:active,draft:active?x.draft:null,editId:active?x.editId:null,run:typeof x.run==="string"?x.run:token()};
+ if(!active&&(s.view==="review"||(s.view==="q"&&good(s.a,true)&&x.editing===true))) s.view="result";
+ }
+ else warn("进度记录读不到了，已经回到首页。");
+ } 
+}catch(e){if(e instanceof SyntaxError)warn("进度记录格式有误，已经回到首页。");else{storage=false;warn("这个浏览器不允许保存。可以继续做题，但刷新后可能丢失进度。")}}
+function save(){if(!storage)return;try{localStorage.setItem(K,JSON.stringify(s))}catch{storage=false;warn("这个浏览器不允许保存。可以继续做题，但刷新后可能丢失进度。")}}
+const done=()=>good(s.a,true);
+function beginEdit(){if(!done())return false;if(!s.editing){s.editing=true;s.draft=s.a.slice();s.editId=token();}return true}
+function dropDraft(){s.editing=false;s.draft=null;s.editId=null;}
+const edits=()=>s.editing?s.draft.reduce((n,v,i)=>n+(v!==s.a[i]),0):0;
+let advanceTimer=0;
+function stopAdvance(){if(advanceTimer){clearTimeout(advanceTimer);advanceTimer=0;}}
+function advanceQuestion(){
+ if(s.view!=="q"||s.editing||s.a[s.q]===null)return;
+ stopAdvance();if(s.q===step-1)finish();else{s.q++;view(true,"push");}
+}
+function armAdvance(){
+ const run=s.run,q=s.q;
+ stopAdvance();advanceTimer=setTimeout(()=>{
+  advanceTimer=0;
+  if(s.run===run&&s.view==="q"&&!s.editing&&s.q===q)advanceQuestion();
+ },220);
+}
+const answerCount=()=>s.a.filter(v=>v!==null).length, fmt=n=>String(n).padStart(2,"0");
+const chips=c=>'<span class="chips">'+vector(c).map((v,j)=>v?'<span class="chip">'+types[j].d+' +'+v+'</span>':'').join("")+'</span>';
+const names=t=>t.top.map(i=>types[i].n).join("、");
+const scoreLine=t=>t.score.map((v,i)=>types[i].d+" "+v).join(" / ");
+const svgHero='<svg aria-hidden="true" viewBox="0 0 400 330"><defs><pattern id="spiceDots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#f5a876" opacity=".45"/></pattern></defs><g transform="rotate(12 237 171)"><circle cx="230" cy="172" r="119" fill="#793b2c" stroke="#d98c67"/><circle cx="230" cy="172" r="108" fill="url(#spiceDots)" stroke="#c57c54" stroke-dasharray="3 5"/><path d="M98 172h267M230 44v262" stroke="#d08260" opacity=".55"/><path d="M249 104c39-6 65 19 52 56-16 45-73 78-151 78-18 0-26-6-27-16 29 3 78-14 92-52 8-20 6-34 13-48 4-9 11-15 21-18Z" fill="#df614b" stroke="#ffd09a" stroke-width="2.6"/><path d="M228 122c-1-25 13-44 34-53 4-2 11-3 15-1l4 10c-21 6-30 13-30 32 12-3 21 1 26 10-16 2-30-4-35-4l-15 11Z" fill="#779477" stroke="#f4cf89" stroke-width="2"/><path d="M275 139c2-9-4-17-10-18M263 163c-10 24-38 46-83 59" stroke="#ffb889" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M323 70v23m-11-12h22M107 205v22m-11-11h22M300 233v30m-15-15h30" stroke="#ffc457" stroke-width="2"/><text x="230" y="290" text-anchor="middle" fill="#ffbea1" font-family="monospace" font-size="11" letter-spacing="2">BATCH Nº 002</text></g></svg>';
+function teasers(){return '<section class="prophecy" aria-labelledby="prophecy-title"><div class="kicker">反应预告 / 01—08</div><h2 id="prophecy-title">你是哪味反应？</h2><ul class="prophecy-grid">'+types.map((p,i)=>'<li><span class="lead-glyph" aria-hidden="true">'+p.glyph+'</span><div><strong>'+p.n+'</strong><span>'+dossierNotes[i].tease+'</span></div></li>').join("")+'</ul></section>'}
+function home(){return '<section class="hero"><div class="bigGhost" aria-hidden="true">002</div>'+svgHero+'<div class="heroInner"><div><span class="issue mono">试饮 002 / 日常情境</span><h1>测测你<br>有多<em>恶毒？</em></h1></div><p>下手有分寸，开口有辣度。<br>测的是戏里的应对风格，不是人品。</p></div></section><div class="homeActions"><button class="cta" data-do="start"><span>'+(done()?'打开我的试饮报告':answerCount()?'继续做题 · 已答 '+answerCount()+' / '+step:'开始测试')+'</span><span aria-hidden="true">↗</span></button></div><p class="subline">16 道原创场景 · 约 3–4 分钟 · 无需登录</p>'+teasers()}
+function question(){
+ const i=s.q,q=qs[i], n=answerCount(), selected=(s.editing?s.draft:s.a)[i];
+ const meter='<div class="meter" aria-hidden="true">'+qs.map((_,j)=>'<i class="'+(j===i?'here':s.a[j]!==null?'done':'')+'"></i>').join("")+'</div>';
+ return '<section class="q"><div class="row"><div class="q-head"><strong>'+fmt(i+1)+'</strong><span class="mono"> / '+step+'</span></div><button class="quiet topback" data-do="'+(s.editing?'review':'home')+'">'+(s.editing?'返回改题列表':'返回封面')+'</button></div>'+meter+'<div class="kicker">'+(s.editing?'改答案 / 重新核算':'配方环节 / SCENE '+fmt(i+1))+'</div><h1 id="qtitle">'+q[0]+'</h1><p class="prompt" id="qprompt">'+q[1]+'</p><div class="answers" role="radiogroup" aria-labelledby="qtitle qprompt" aria-describedby="qprogress">'+q[2].map((c,j)=>'<button class="option" data-choice="'+j+'" aria-checked="'+(selected===j)+'" role="radio"><b aria-hidden="true">'+L[j]+'</b><span>'+c[0]+'</span></button>').join("")+'</div><div class="actions"><button class="quiet" data-do="'+(s.editing?'abort-edit':'prev')+'" '+(!s.editing&&i===0?'disabled':'')+'>'+(s.editing?'取消改动':'上一题')+'</button><button class="cta" data-do="next" '+((s.editing?!edits():selected===null)?'disabled':'')+'>'+(s.editing?'应用改动':i===step-1?'打开我的报告':'下一题')+' <span aria-hidden="true">→</span></button></div><p class="subline" id="qprogress">已答 '+n+' / '+step+(s.editing?' · '+edits()+' 处待应用，取消不会改原结果':' · 点选后自动继续')+'</p></section>';
+}
+function radar(scores){
+ const center=125,radius=82;
+ const point=(i,r)=>{const a=i*Math.PI/4-Math.PI/2;return [+(center+r*Math.cos(a)).toFixed(2),+(center+r*Math.sin(a)).toFixed(2)];};
+ const ring=r=>types.map((_,i)=>point(i,r).join(",")).join(" ");
+ const axes=types.map((t,i)=>{const [x,y]=point(i,radius),[tx,ty]=point(i,106);return '<path d="M125 125L'+x+' '+y+'" fill="none" stroke="#996b56"/><text x="'+tx+'" y="'+ty+'" dominant-baseline="middle" text-anchor="middle" fill="#ffb1a1" font-size="12">'+t.d+'</text>'}).join("");
+ return '<svg aria-hidden="true" viewBox="0 0 250 250" class="radar-eight"><g fill="none" stroke="#996b56" stroke-width="1">'+[.25,.5,.75,1].map(z=>'<polygon points="'+ring(radius*z)+'"/>').join("")+'</g>'+axes+'<polygon points="'+scores.map((v,i)=>point(i,radius*v/CAP).join(",")).join(" ")+'" fill="#ffc457" fill-opacity=".24" stroke="#ffc457" stroke-width="2"/>'+scores.map((v,i)=>{const [x,y]=point(i,radius*v/CAP);return '<circle cx="'+x+'" cy="'+y+'" r="2.8" fill="#ffc457"/>'}).join("")+'</svg>';
+}
+function reasoning(t){
+ const max=t.score[t.order[0]],gap=max-t.score[t.order[1]];
+ if(t.top.length>1)return t.top.map(i=>types[i].n).join("、")+"都拿了 "+max+" 分。本次并列，不强行分主次。";
+ return types[t.order[0]].n+"以 "+max+" 分领先。"+(gap<=2?"只领先第二项 "+gap+" 分，后一项也相当接近；改一题可能换位。":"比第二高的维度多 "+gap+" 分。");
+}
+function changes(){
+ if(!s.previous)return "";
+ const c=compare(s.previous,s.a), switched=names(c.old)!==names(c.now);
+ return '<section class="rsection" id="change"><div class="kicker">REVISION LOG / 改题记录</div><h2>改一题，分数差在哪？</h2>'+
+ (c.rows.length?'<p>改了 '+c.rows.length+' 道题。'+(switched?'结果从「'+names(c.old)+'」变为「'+names(c.now)+'」。':'最高分画像仍是「'+names(c.now)+'」。')+'</p><div class="insight">'+c.delta.map((v,i)=>types[i].d+' '+c.old.score[i]+' → '+c.now.score[i]+'（'+(v>0?'+':'')+v+'）').join('；')+'</div><p>剧本辣度 '+heat(s.previous).points+' → '+heat(s.a).points+' / 48。</p>'+c.rows.map(({i,old,now})=>'<div class="change"><strong>第 '+(i+1)+' 题 · '+qs[i][0]+'</strong><p>原选：'+old[0]+'</p>'+chips(old)+'<p>现选：'+now[0]+'</p>'+chips(now)+'</div>').join(''):'<p>没有更换答案，八项分数与画像不变。</p>')+'</section>';
+}
+function subtype(t){
+ const left=t.order.filter(i=>!t.top.includes(i));
+ if(!left.length)return "";
+ const next=left.filter(i=>t.score[i]===t.score[left[0]]);
+ return '<p class="subtype"><b>'+(next.length>1?'副型并列':'副型')+'</b> '+next.map(i=>types[i].n).join('、')+'</p>';
+}
+function profileNote(i,tie){
+ const p=types[i],n=dossierNotes[i];
+ return '<div class="reportBody">'+(tie?'<header class="profileIntro"><h3>'+p.n+'</h3><p>'+p.desc+'</p></header>':'')+
+ '<div class="reportPair"><div><b>01 / 你毒在哪</b><p>'+p.gift+'</p></div><div><b>02 / 什么最容易惹毛你</b><p>'+n.trigger+'</p></div></div>'+
+ '<div class="reportPair"><div><b>03 / 容易翻车的地方</b><p>'+p.trap+'</p></div><div class="field-notes counter"><div><b>04 / 你的克星是谁 · '+n.counter+'</b><p>'+n.counterNote+'</p></div></div></div>'+
+ '<div class="reportAlly"><b>和谁搭就不容易失控 · '+n.ally+'</b><p>'+n.why+'</p></div>'+
+ '<div class="reportSay"><b>'+n.tryLabel+'</b><p>「'+n.tryLine+'」</p></div></div>';
+}
+function result(){
+ const t=compute(s.a),m=types[t.order[0]],tie=t.top.length>1;
+ const peak=t.score[t.order[0]],matchPercent=pct(peak),hot=heat(s.a);
+ const tags=t.top.length>1?t.top.map(i=>types[i].d):[m.d,dossierNotes[t.order[0]].tease];
+ return '<article><div class="dossier"><div class="kicker">试饮记录 / '+(tie?'并列配方':'配方 '+m.code)+'</div><span class="sigil" aria-hidden="true">'+(tie?'✧':m.glyph)+'</span><h1>'+(tie?'拼盘反应':m.n)+'</h1><div class="profileTags" aria-label="结果标签">'+tags.map(tag=>'<span>'+tag+'</span>').join("")+'</div><blockquote>'+(tie?names(t):'心声｜「'+m.quote+'」')+'</blockquote><p>'+(tie?'混合型｜没有唯一第一名。你的选择同时符合这些行事风格。':m.desc)+'</p><div class="match-gauge"><span class="match-pill">'+(tie?'并列最高匹配度':'最高匹配度')+' <strong>'+matchPercent+'%</strong></span></div><p class="matchRead">最高画像得分 <b>'+peak+' / 24</b>。只表示本轮答案有多像该画像，不是人品或恶毒分；剧本辣度另算。</p>'+subtype(t)+'</div>'+heatView(hot)+
+ '<div class="actions"><button class="cta" data-do="share">生成分享图</button><button class="secondary" data-do="review">查看／改答案</button></div><div id="share"></div>'+
+ '<section class="rsection notes"><div class="kicker">TASTING NOTES / 试饮笔记</div><h2>'+(tie?'并列画像':'用在生活里，你会怎么回？')+'</h2>'+t.top.map(i=>profileNote(i,tie)).join("")+'</section>'+
+ changes()+'<section class="rsection radarBlock"><div class="kicker">TASTE GRAPH / 八味分布</div><h2>八维反应雷达</h2><div class="chart">'+radar(t.score)+'<ul class="scores">'+types.map((p,i)=>'<li><span>'+p.n+'</span><strong>'+t.score[i]+'<small> / 24</small></strong></li>').join("")+'</ul></div></section><details class="score-details"><summary>展开计分说明</summary><p class="subline">每题选择会给一种画像加 2 分，再给另一种加 1 分。八种画像的个人上限都是 24 分，16 题合计 48 分。匹配度 = 最高分 ÷ 24，四舍五入取整，不是概率。副型取下一档最高分；同分并列。</p><p class="subline">辣度独立核算：每个虚构选项按台词的直白／戏剧程度计 0–3 分，总分 0–48。0–12 清口、13–24 微辣、25–36 带劲、37–48 满格。它不参与画像排序。</p><div class="insight">'+reasoning(t)+'</div><details><summary>查看 '+step+' 道题的得分明细</summary>'+qs.map((q,i)=>'<div class="change"><strong>'+fmt(i+1)+' · '+q[0]+'</strong><p>'+L[s.a[i]]+'．'+q[2][s.a[i]][0]+'</p>'+chips(q[2][s.a[i]])+'<p class="subline">本题剧本辣度：+'+q[2][s.a[i]][3]+' 分</p>'+'</div>').join("")+'</details></details>'+
+ '<div class="actions"><button class="quiet" data-do="reset">重新测试</button><button class="quiet" data-do="home">返回封面</button></div><div id="confirm"></div></article>';
+}
+function review(){
+ const count=edits();
+ return '<section class="review"><div class="kicker">答题底稿 / ANSWERS</div><h1>这 '+step+' 题，你是怎么选的</h1><p class="prompt">点一题重选。应用前不会影响原结果，也能一次取消全部改动。</p><div class="actions"><button class="quiet" data-do="abort-edit">'+(count?'取消改动':'返回结果')+'</button><button class="cta" data-do="apply-edit" '+(count?'':'disabled')+'>应用改动'+(count?'（'+count+' 题）':'')+'</button></div>'+qs.map((q,i)=>{const idx=s.draft[i],opt=q[2][idx],dirty=idx!==s.a[i];return '<button class="reviewline" data-edit="'+i+'" data-dirty="'+dirty+'"><strong>'+fmt(i+1)+' / '+q[0]+' <span class="sr">修改这道题</span></strong><span>'+L[idx]+'．'+opt[0]+'　·　'+types[opt[1]].d+' +2，'+types[opt[2]].d+' +1</span>'+(dirty?'<span class="draft-badge">待应用｜原选 '+L[s.a[i]]+'</span>':'')+'</button>'}).join("")+'</section>';
+}
+const ROUTER="venom-report-v1";
+try{history.scrollRestoration="manual";}catch{}
+const route=()=>({marker:ROUTER,run:s.run,view:s.view,q:s.q,edit:s.editing?s.editId:null});
+function tracked(x){return x&&x.marker===ROUTER&&x.run===s.run;}
+function syncHistory(mode){
+ if(mode==="none")return;
+ try{
+  const cur=history.state, now=route();
+  if(mode==="push"&&tracked(cur)){
+   history.pushState({...now,from:{view:cur.view,q:cur.q,edit:cur.edit}},"");
+  }else history.replaceState({...now,from:tracked(cur)?cur.from:null},"");
+ }catch{}
+}
+function view(focus=true,mode="replace"){
+ if((s.view==="result"||s.view==="review")&&!done()){s.view="q";s.q=s.a.findIndex(v=>v===null);dropDraft();}
+ stopAdvance();
+ if(s.view==="review"&&!s.editing)beginEdit();
+ root.innerHTML=({home,q:question,result,review})[s.view]();save();syncHistory(mode);
+ if(focus){root.focus({preventScroll:true});window.scrollTo(0,0)}
+}
+window.addEventListener("popstate",event=>{
+ const target=event.state;
+ if(!tracked(target)){dropDraft();s.view="home";view(true);return;}
+ if(target.edit){
+  if(s.editing&&target.edit===s.editId){s.view=target.view;s.q=target.q;view(true);return}
+  dropDraft();s.view=done()?"result":"home";view(true);return;
+ }
+ dropDraft();
+ s.view=target.view;s.q=target.q;
+ if(s.view==="q"&&done()&&good(s.baseline,true))beginEdit();
+ view(true);
+});
+function previous(){
+ if(s.q===0)return;
+ const cur=history.state,f=cur?.from;
+ if(tracked(cur)&&f?.view==="q"&&f.q===s.q-1&&!f.edit){history.back();return;}
+ s.q--;view();
+}
+function finish(){
+ if(s.editing){applyDraft();return;}
+ if(!done()){s.q=s.a.findIndex(v=>v===null);s.view="q";view();return;}
+ s.baseline=s.a.slice();s.view="result";view(true,"push");
+}
+function applyDraft(){
+ if(!edits())return;
+ s.previous=s.a.slice();s.a=s.draft.slice();s.baseline=s.a.slice();const n=editsBeforeCommit(s.previous,s.a);
+ dropDraft();s.view="result";view();$("live").textContent="已应用 "+n+" 道题的改动。";
+}
+function editsBeforeCommit(a,b){return a.reduce((n,v,i)=>n+(v!==b[i]),0)}
+function cancelDraft(){
+ const n=edits();dropDraft();s.view="result";view();
+ if(n)$("live").textContent="已取消改动，原结果不变。";
+}
+function select(j){
+ if(!s.editing&&advanceTimer)return;
+ (s.editing?s.draft:s.a)[s.q]=j;save();
+ root.querySelectorAll("[data-choice]").forEach(b=>b.setAttribute("aria-checked",String(+b.dataset.choice===j)));
+ root.querySelector('[data-do="next"]').disabled=s.editing&&!edits();
+ root.querySelector(".subline").textContent="已答 "+answerCount()+" / "+step+(s.editing?" · "+edits()+" 处待应用，取消不会改原结果":" · 点选后自动继续");
+ $("live").textContent="已选 "+L[j];
+ if(!s.editing)armAdvance();
+}
+function share(){
+ const t=compute(s.a),m=types[t.order[0]],tie=t.top.length>1,hot=heat(s.a),title=tie?"拼盘反应":m.n,peak=t.score[t.order[0]],match=pct(peak);
+ const c=document.createElement("canvas");c.width=900;c.height=1200;const g=c.getContext("2d");if(!g){$("live").textContent="图片预览不可用，请截图。";$("share").textContent="图片预览不可用，可截图保留上方结果。";return;}
+ const family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif', yellow="#ffc457",cream="#fff0d7",muted="#dfc0af", red="#ffb1a1";
+ const font=(z,w)=>g.font=w+" "+z+"px "+family;
+ function pt(x,y,v,z,color,w=700,max=740){font(z,w);while(g.measureText(v).width>max&&z>11)font(--z,w);g.fillStyle=color;g.fillText(v,x,y);}
+ function wrapped(text,x,y,z,width,lh,color,w=650){
+   font(z,w);let row="";
+   for(const ch of text){if(row&&g.measureText(row+ch).width>width){pt(x,y,row,z,color,w,width);row=ch;y+=lh;}else row+=ch;}
+   if(row)pt(x,y,row,z,color,w,width);return y;
+ }
+ function rule(x,y,u,color="#996750"){g.strokeStyle=color;g.beginPath();g.moveTo(x,y);g.lineTo(u,y);g.stroke();}
+ g.fillStyle="#241814";g.fillRect(0,0,900,1200);g.strokeStyle="#996750";g.lineWidth=2;g.strokeRect(36,36,828,1128);
+ g.fillStyle="#502c22";g.fillRect(58,58,784,150);g.fillStyle=yellow;g.fillRect(81,86,12,86);
+ pt(108,120,"不正经研究所",29,yellow);pt(108,171,"测测你有多恶毒？",39,cream,850);
+ pt(710,110,"NO. 002",18,red,700,112);
+ pt(75,260,tie?"多人格拼盘 · 混合型":"你的毒舌画像  /  "+m.code,23,red);
+ pt(75,352,title,88,cream,950,747);
+ g.fillStyle="#683c2c";g.fillRect(76,390,360,86);g.fillRect(465,390,359,86);
+ pt(91,422,(tie?"并列最高":"最高")+"匹配度 "+match+"%",35,yellow,850,329);
+ pt(92,453,peak+" / 24 · 只表示本轮答案有多像",20,muted,650,327);
+ pt(480,422,"剧本辣度 · "+hot.name,32,red,850,329);
+ pt(480,453,hot.points+" / 48 · 独立计分，不评价人品",20,muted,650,329);
+ let second=t.order.filter(i=>!t.top.includes(i));
+ let secondLabel=second.length?second.filter(i=>t.score[i]===t.score[second[0]]).map(i=>types[i].n):[];
+ let cut=(a)=>a.length>3?a.slice(0,3).join("、")+" 等"+a.length+"种":a.join("、");
+ const detail=tie?"并列："+(t.top.length===8?"八种画像都同分":cut(t.top.map(i=>types[i].n)))+(second.length?"｜副型："+cut(secondLabel):"｜无独立副型"):"副型："+cut(secondLabel);
+ pt(76,515,detail,26,muted,700);
+ g.fillStyle="#432a20";g.fillRect(76,542,748,190);g.fillStyle="#ffb1a1";g.fillRect(76,542,5,190);
+ pt(100,581,"一句心声  /  唱反调实录",21,yellow);
+ const hook=tie?(t.top.length===8?"我没固定套路。谁惹的，要看具体情况。":"我不是每次都一个反应。得看今天是谁来惹。"):m.quote;
+ wrapped("「"+hook+"」",100,632,35,688,49,cream,850);
+ pt(76,777,"你的八维反应",27,red);rule(265,770,825);
+ types.forEach((p,i)=>{const x=76+(i>=4?390:0),y=827+(i%4)*60;
+   pt(x,y,p.n,25,cream,720,235);pt(x+247,y,t.score[i]+" / 24",23,yellow,730,105);
+   g.fillStyle="#64453b";g.fillRect(x,y+12,355,8);g.fillStyle=yellow;g.fillRect(x,y+12,355*t.score[i]/CAP,8);
+ });
+ rule(76,1049,824);
+ pt(76,1090,"到你了 · 你最擅长哪种回嘴？",30,yellow,850);
+ pt(76,1128,"16 道虚构场景 · 娱乐测试，不是心理测评",22,muted,600);
+ const url=c.toDataURL("image/png"),box=$("share");box.innerHTML='<section class="shareBox"><h2>你的辣度实验分享卡</h2><p class="subline">不含逐题答案，保存为 900 × 1200 的 PNG。</p><img class="shareImg" alt="辣度实验结果分享图"><a class="cta anchor" download="辣度实验.png">下载 PNG</a> <button class="quiet" data-do="close-share">收起</button><p class="share-fallback">下载没反应，可以长按图片保存，也可以截图。内置预览有限制时，用浏览器打开再试。</p></section>';
+ box.querySelector("img").src=url;box.querySelector("img").alt=title+"，匹配度 "+match+"%，剧本辣度 "+hot.points+" / 48。不正经研究所。";box.querySelector("a").href=url;box.querySelector("a").focus({preventScroll:true});box.scrollIntoView({block:"nearest"});
+}
+root.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b||b.disabled)return;
+ if(b.hasAttribute("data-choice")){select(+b.dataset.choice);return}
+ if(b.hasAttribute("data-edit")){if(beginEdit()){s.q=+b.dataset.edit;s.view="q";view(true,"push");}return}
+ switch(b.dataset.do){
+ case "start":
+  if(done()){dropDraft();s.baseline=s.a.slice();s.view="result";view(true,"push");}
+  else{s.q=s.a.findIndex(v=>v===null);s.view="q";view(true,"push");}
+  break;
+ case "home":dropDraft();s.view="home";view(true,"push");break;
+ case "review":
+  if(beginEdit()){
+   const cur=history.state;
+   if(s.view==="q"&&tracked(cur)&&cur.from?.view==="review"&&cur.from.edit===s.editId){history.back();break;}
+   const mode=s.view==="result"?"push":"replace";s.view="review";view(true,mode);
+  }
+  break;
+ case "prev":previous();break;
+ case "next":
+  if(s.editing)applyDraft();
+  else advanceQuestion();
+  break;
+ case "apply-edit":applyDraft();break;
+ case "abort-edit":cancelDraft();break;
+ case "share":share();break;
+ case "close-share":$("share").replaceChildren();root.querySelector('[data-do="share"]').focus();break;
+ case "reset":$("confirm").innerHTML='<div class="confirm"><p>重测会清除本轮答案和改题对比。确认重新开始？</p><div class="actions"><button class="quiet" data-do="cancel">取消</button><button class="cta" data-do="wipe">确认重测</button></div></div>';$("confirm").querySelector("button").focus();break;
+ case "cancel":$("confirm").replaceChildren();root.querySelector('[data-do="reset"]').focus();break;
+ case "wipe":stopAdvance();s=empty();s.view="q";view();$("live").textContent="已清除旧答案，从第 1 题重新开始。";break;
+ }
+});
+root.addEventListener("keydown",e=>{const b=e.target.closest("[data-choice]");if(b&&["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key)){e.preventDefault();const j=(+b.dataset.choice+(e.key==="ArrowUp"||e.key==="ArrowLeft"?3:1))%4;root.querySelector('[data-choice="'+j+'"]').focus()}});
+view(false);
+
+}
+function openArchive(){
+let open=false;
+try{open=sessionStorage.getItem('absurd-lab-venom-access-v2')==='ok'}catch{}
+if(open){runArchive();return}
+const code=document.getElementById('access-code'),err=document.getElementById('access-error'),unlock=document.getElementById('access-unlock'),toggle=document.getElementById('access-toggle');
+function unlockArchive(){
+ const entered=code.value.normalize('NFKC').trim();
+ if(entered!=='9900'){
+  code.value='';code.setAttribute('aria-invalid','true');
+  err.textContent=entered?'密码不正确，请重新输入。':'请输入密码。';
+  code.focus();return;
+ }
+ try{sessionStorage.setItem('absurd-lab-venom-access-v2','ok')}catch{}
+ code.value='';
+ runArchive();
+ document.getElementById('content').focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+unlock.addEventListener('click',unlockArchive);
+code.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();unlockArchive()}});
+toggle.addEventListener('click',()=>{
+ const masked=code.type==='password';
+ code.type=masked?'text':'password';
+ toggle.textContent=masked?'隐藏':'显示';
+ toggle.setAttribute('aria-label',masked?'隐藏密码':'显示密码');
+});
+code.addEventListener('input',()=>{if(code.hasAttribute('aria-invalid')){code.removeAttribute('aria-invalid');err.textContent='';}});
+unlock.disabled=false;toggle.disabled=false;document.getElementById('access-hint').hidden=true;
+}
+openArchive();
+</script></body></html>
